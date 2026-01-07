@@ -13,7 +13,7 @@ const TabForm = () => {
     });
 
     const [errors, setErrors] = useState({
-        name: 'Name is not valid'
+        //name: 'Name is not valid'
     });
 
     const [activeTab, setActiveTab] = useState(0);
